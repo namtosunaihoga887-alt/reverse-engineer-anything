@@ -1,0 +1,249 @@
+{
+  "_note": "Package-prefix signatures for common third-party SDKs. A prefix match is an OBSERVATION that a class name exists in the package. It does not show the SDK is initialized, what data it collects, or where it sends it. Verify with code and traffic evidence. Extend this list for your target.",
+  "sdks": [
+    {
+      "name": "Firebase Analytics / Google Analytics",
+      "category": "analytics",
+      "prefixes": [
+        "com.google.firebase.analytics",
+        "com.google.android.gms.measurement"
+      ]
+    },
+    {
+      "name": "Firebase Crashlytics",
+      "category": "crash-reporting",
+      "prefixes": [
+        "com.google.firebase.crashlytics"
+      ]
+    },
+    {
+      "name": "Firebase Cloud Messaging",
+      "category": "push",
+      "prefixes": [
+        "com.google.firebase.messaging"
+      ]
+    },
+    {
+      "name": "Google Mobile Ads (AdMob)",
+      "category": "ads",
+      "prefixes": [
+        "com.google.android.gms.ads"
+      ]
+    },
+    {
+      "name": "Google Sign-In / Auth",
+      "category": "auth",
+      "prefixes": [
+        "com.google.android.gms.auth"
+      ]
+    },
+    {
+      "name": "Google Play Games Services",
+      "category": "games-services",
+      "prefixes": [
+        "com.google.android.gms.games"
+      ]
+    },
+    {
+      "name": "Google Play Billing",
+      "category": "payments",
+      "prefixes": [
+        "com.android.billingclient"
+      ]
+    },
+    {
+      "name": "Facebook / Meta SDK",
+      "category": "social-attribution",
+      "prefixes": [
+        "com.facebook.login",
+        "com.facebook.appevents",
+        "com.facebook.share",
+        "com.facebook.FacebookSdk"
+      ]
+    },
+    {
+      "name": "Meta Audience Network",
+      "category": "ads",
+      "prefixes": [
+        "com.facebook.ads"
+      ]
+    },
+    {
+      "name": "AppsFlyer",
+      "category": "attribution",
+      "prefixes": [
+        "com.appsflyer"
+      ]
+    },
+    {
+      "name": "Adjust",
+      "category": "attribution",
+      "prefixes": [
+        "com.adjust.sdk"
+      ]
+    },
+    {
+      "name": "Branch",
+      "category": "attribution",
+      "prefixes": [
+        "io.branch"
+      ]
+    },
+    {
+      "name": "Singular",
+      "category": "attribution",
+      "prefixes": [
+        "com.singular.sdk"
+      ]
+    },
+    {
+      "name": "Unity Ads / Unity Services",
+      "category": "ads",
+      "prefixes": [
+        "com.unity3d.ads",
+        "com.unity3d.services",
+        "com.unity.services"
+      ]
+    },
+    {
+      "name": "AppLovin",
+      "category": "ads",
+      "prefixes": [
+        "com.applovin"
+      ]
+    },
+    {
+      "name": "ironSource / LevelPlay",
+      "category": "ads",
+      "prefixes": [
+        "com.ironsource"
+      ]
+    },
+    {
+      "name": "Vungle / Liftoff",
+      "category": "ads",
+      "prefixes": [
+        "com.vungle"
+      ]
+    },
+    {
+      "name": "Chartboost",
+      "category": "ads",
+      "prefixes": [
+        "com.chartboost"
+      ]
+    },
+    {
+      "name": "InMobi",
+      "category": "ads",
+      "prefixes": [
+        "com.inmobi"
+      ]
+    },
+    {
+      "name": "Mintegral",
+      "category": "ads",
+      "prefixes": [
+        "com.mbridge"
+      ]
+    },
+    {
+      "name": "Pangle (ByteDance ads)",
+      "category": "ads",
+      "prefixes": [
+        "com.bytedance.sdk.openadsdk"
+      ]
+    },
+    {
+      "name": "Amplitude",
+      "category": "analytics",
+      "prefixes": [
+        "com.amplitude"
+      ]
+    },
+    {
+      "name": "Mixpanel",
+      "category": "analytics",
+      "prefixes": [
+        "com.mixpanel"
+      ]
+    },
+    {
+      "name": "Segment",
+      "category": "analytics",
+      "prefixes": [
+        "com.segment.analytics"
+      ]
+    },
+    {
+      "name": "Datadog",
+      "category": "observability",
+      "prefixes": [
+        "com.datadog.android"
+      ]
+    },
+    {
+      "name": "Sentry",
+      "category": "crash-reporting",
+      "prefixes": [
+        "io.sentry"
+      ]
+    },
+    {
+      "name": "Bugsnag",
+      "category": "crash-reporting",
+      "prefixes": [
+        "com.bugsnag"
+      ]
+    },
+    {
+      "name": "Microsoft App Center",
+      "category": "analytics",
+      "prefixes": [
+        "com.microsoft.appcenter"
+      ]
+    },
+    {
+      "name": "OneSignal",
+      "category": "push",
+      "prefixes": [
+        "com.onesignal"
+      ]
+    },
+    {
+      "name": "CleverTap",
+      "category": "engagement",
+      "prefixes": [
+        "com.clevertap"
+      ]
+    },
+    {
+      "name": "MoEngage",
+      "category": "engagement",
+      "prefixes": [
+        "com.moengage"
+      ]
+    },
+    {
+      "name": "Razorpay",
+      "category": "payments",
+      "prefixes": [
+        "com.razorpay"
+      ]
+    },
+    {
+      "name": "PayU",
+      "category": "payments",
+      "prefixes": [
+        "com.payu"
+      ]
+    },
+    {
+      "name": "Stripe",
+      "category": "payments",
+      "prefixes": [
+        "com.stripe"
+      ]
+    }
+  ]
+}
